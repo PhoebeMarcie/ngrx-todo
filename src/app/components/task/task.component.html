@@ -1,0 +1,9 @@
+ <h1>Task List</h1>
+ <ul>
+  <li *ngFor="let task of tasks$ | async">
+     {{ task.title }}
+        <button (click)="delete(task.id)">Delete</button>
+  </li>
+ </ul>
+ <input [(ngModel)]="newTitle" placeholder="New Task">
+    <button (click)="add()">Add Task</button>
